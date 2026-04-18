@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 7 - Autopsy Case Investigation</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="gs-header">
+  <div class="gs-menu-btn">☰</div>
+  <div class="gs-site-name">Digital Forensics Lab</div>
+  <nav class="gs-header-nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+  </nav>
+</header>
+
+<div class="gs-breadcrumb">
+  <a href="../index.html">Home</a> / Experiment 7
+</div>
+
+<div class="gs-subpage-banner">
+  <div class="gs-exp-num">EXPERIMENT 7</div>
+  <h1>Live forensic case investigation using Autopsy</h1>
+</div>
+
+<div class="gs-content">
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Aim</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      To conduct a comprehensive forensic investigation of a disk image using Autopsy digital forensics platform and analyze various artifacts.
+    </p>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Theory</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      Autopsy is a free, open-source digital forensics platform used by law enforcement, military, and corporate investigators to analyze hard drives and smartphones. It provides a graphical interface to The Sleuth Kit and other forensic tools.
+    </p>
+    <p class="gs-text">
+      Autopsy can analyze disk images in various formats (E01, DD, etc.) and automatically extracts artifacts such as web history, deleted files, EXIF data from images, email messages, and more. It uses ingest modules to process the data and present findings in an organized manner.
+    </p>
+    <p class="gs-text">
+      The tool creates a case file that organizes all evidence and analysis. Investigators can add tags, comments, and generate reports. Autopsy supports keyword searching across all files and can recover deleted files from unallocated space.
+    </p>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Tools Required</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <ul class="gs-list">
+      <li>Autopsy Digital Forensics Platform (free download)</li>
+      <li>A forensic disk image (E01 or DD format)</li>
+      <li>Sufficient RAM and storage for processing</li>
+      <li>Windows operating system</li>
+    </ul>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Procedure</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <ol class="gs-steps">
+      <li>Download and install Autopsy from the official website (sleuthkit.org)</li>
+      <li>Launch Autopsy and create a new case (enter case name, number, examiner details)</li>
+      <li>Add a data source - select the disk image file to analyze</li>
+      <li>Configure ingest modules (select which analysis modules to run):
+        <ul class="gs-list">
+          <li>Recent Activity - browser history, downloads, recent documents</li>
+          <li>Hash Lookup - identify known files</li>
+          <li>File Type Identification - categorize files</li>
+          <li>Keyword Search - search for specific terms</li>
+          <li>Email Parser - extract email messages</li>
+        </ul>
+      </li>
+      <li>Start the ingest process and wait for analysis to complete</li>
+      <li>Browse the Results tree to examine extracted artifacts</li>
+      <li>Check Web History, Web Downloads, and Web Cookies</li>
+      <li>Examine the Deleted Files section for recovered files</li>
+      <li>Use keyword search to find specific content</li>
+      <li>Tag important evidence and add examiner comments</li>
+      <li>Generate an HTML report summarizing findings</li>
+    </ol>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Screenshots</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <div class="gs-image-row">
+      <div class="gs-image-block">
+        <img src="images/exp7/image.png" alt="Autopsy case investigation">
+        <div class="gs-image-caption">Autopsy live forensic case investigation interface</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Result</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      A comprehensive forensic investigation was successfully conducted using Autopsy. The tool automatically extracted various artifacts including web browsing history, deleted files, and metadata from images. The organized presentation of findings and the ability to generate reports makes Autopsy an effective tool for digital forensic investigations.
+    </p>
+  </div>
+
+  <div class="gs-exp-nav">
+    <a href="exp6.html">← Experiment 6</a>
+    <a href="exp8.html">Experiment 8 →</a>
+  </div>
+
+</div>
+
+<footer class="gs-footer">
+  <div class="gs-footer-bottom">
+    Chandu | Roll No: 2023006061 | GITAM University
+  </div>
+</footer>
+
+</body>
+</html>

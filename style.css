@@ -1,0 +1,386 @@
+/* Authentic Google Sites Theme - Chandu */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #000;
+  background: #fff;
+}
+
+/* ===== GOOGLE SITES HEADER ===== */
+.gs-header {
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0 16px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.gs-menu-btn {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #5f6368;
+  cursor: pointer;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.gs-menu-btn:hover {
+  background: rgba(0,0,0,0.04);
+}
+
+.gs-site-name {
+  font-size: 18px;
+  font-weight: 400;
+  color: #202124;
+}
+
+.gs-header-nav {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+
+.gs-header-nav a {
+  padding: 8px 16px;
+  text-decoration: none;
+  color: #5f6368;
+  font-size: 14px;
+}
+
+.gs-header-nav a:hover {
+  color: #202124;
+}
+
+/* ===== HERO BANNER ===== */
+.gs-banner {
+  background: #673AB7;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.gs-banner-title {
+  font-family: 'Roboto Slab', serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.gs-banner-sub {
+  font-size: 16px;
+  color: rgba(255,255,255,0.9);
+  margin-top: 16px;
+}
+
+/* ===== MAIN CONTENT ===== */
+.gs-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===== SECTION ===== */
+.gs-section {
+  padding: 40px 0;
+}
+
+.gs-section-alt {
+  background: #f8f9fa;
+  margin: 0 -24px;
+  padding: 40px 24px;
+}
+
+/* ===== SECTION HEADING (Google Sites style) ===== */
+.gs-heading {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.gs-heading h2 {
+  font-family: 'Roboto Slab', serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: #673AB7;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.gs-heading-line {
+  width: 200px;
+  height: 4px;
+  background: #FF5722;
+  margin: 0 auto;
+}
+
+/* ===== TEXT BLOCK ===== */
+.gs-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #3c4043;
+  margin-bottom: 16px;
+}
+
+.gs-text-center {
+  text-align: center;
+}
+
+/* ===== IMAGE + CAPTION (Google Sites style) ===== */
+.gs-image-row {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 24px 0;
+}
+
+.gs-image-block {
+  flex: 1;
+  min-width: 250px;
+  max-width: 400px;
+  text-align: center;
+}
+
+.gs-image-block img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gs-image-placeholder {
+  background: #e8eaed;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #80868b;
+  font-size: 14px;
+}
+
+.gs-image-caption {
+  font-size: 14px;
+  color: #202124;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+/* ===== SIMPLE LIST ===== */
+.gs-list {
+  list-style: disc;
+  margin-left: 24px;
+  margin-bottom: 16px;
+}
+
+.gs-list li {
+  margin-bottom: 8px;
+  color: #3c4043;
+}
+
+/* ===== NUMBERED STEPS ===== */
+.gs-steps {
+  list-style: decimal;
+  margin-left: 24px;
+  margin-bottom: 16px;
+}
+
+.gs-steps li {
+  margin-bottom: 12px;
+  color: #3c4043;
+  padding-left: 8px;
+}
+
+/* ===== EXPERIMENT PAGE LINKS ===== */
+.gs-exp-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 24px 0;
+}
+
+.gs-exp-link {
+  display: block;
+  padding: 16px 20px;
+  background: #f1f3f4;
+  text-decoration: none;
+  color: #512DA8;
+  font-size: 15px;
+  border-left: 4px solid #673AB7;
+}
+
+.gs-exp-link:hover {
+  background: #EDE7F6;
+}
+
+.gs-exp-link span {
+  color: #5f6368;
+  font-size: 13px;
+  display: block;
+  margin-top: 4px;
+}
+
+/* ===== DIVIDER ===== */
+.gs-divider {
+  height: 4px;
+  background: #FF5722;
+  margin: 32px auto;
+  width: 80%;
+}
+
+/* ===== INFO BOX ===== */
+.gs-info-box {
+  background: #EDE7F6;
+  border-left: 4px solid #673AB7;
+  padding: 16px 20px;
+  margin: 16px 0;
+}
+
+.gs-info-box p {
+  margin: 0;
+  color: #4527A0;
+  font-size: 14px;
+}
+
+/* ===== FOOTER ===== */
+.gs-footer {
+  background: #f1f3f4;
+  padding: 32px 24px;
+  margin-top: 48px;
+}
+
+.gs-footer-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.gs-footer-col h4 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #202124;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.gs-footer-col a {
+  display: block;
+  color: #5f6368;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.gs-footer-col a:hover {
+  color: #512DA8;
+}
+
+.gs-footer-bottom {
+  text-align: center;
+  padding-top: 24px;
+  margin-top: 24px;
+  border-top: 1px solid #dadce0;
+  color: #5f6368;
+  font-size: 13px;
+}
+
+/* ===== SUBPAGE HEADER ===== */
+.gs-subpage-banner {
+  background: #673AB7;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.gs-subpage-banner h1 {
+  font-family: 'Roboto Slab', serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: #fff;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.gs-subpage-banner .gs-exp-num {
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+/* ===== BREADCRUMB ===== */
+.gs-breadcrumb {
+  padding: 12px 24px;
+  font-size: 13px;
+  color: #5f6368;
+  background: #f8f9fa;
+}
+
+.gs-breadcrumb a {
+  color: #512DA8;
+  text-decoration: none;
+}
+
+.gs-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* ===== NAVIGATION BETWEEN EXPERIMENTS ===== */
+.gs-exp-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid #dadce0;
+}
+
+.gs-exp-nav a {
+  color: #512DA8;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.gs-exp-nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+  .gs-header-nav {
+    display: none;
+  }
+  
+  .gs-banner-title {
+    font-size: 32px;
+  }
+  
+  .gs-image-row {
+    flex-direction: column;
+  }
+  
+  .gs-image-block {
+    max-width: 100%;
+  }
+}

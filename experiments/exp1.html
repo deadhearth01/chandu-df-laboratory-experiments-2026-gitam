@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 1 - Recovering Deleted Files</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="gs-header">
+  <div class="gs-menu-btn">☰</div>
+  <div class="gs-site-name">Digital Forensics Lab</div>
+  <nav class="gs-header-nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+  </nav>
+</header>
+
+<div class="gs-breadcrumb">
+  <a href="../index.html">Home</a> / Experiment 1
+</div>
+
+<div class="gs-subpage-banner">
+  <div class="gs-exp-num">EXPERIMENT 1</div>
+  <h1>Recovering the deleted files using forensic tools</h1>
+</div>
+
+<div class="gs-content">
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Aim</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      To recover deleted files from a storage device using digital forensic tools like Recuva and Autopsy.
+    </p>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Theory</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      When a file is deleted from a computer, the operating system does not actually erase the data from the storage device. Instead, it simply marks that space as available for new data. The actual file content remains on the disk until it gets overwritten by new files.
+    </p>
+    <p class="gs-text">
+      This is why forensic tools can recover deleted files. They scan the storage device at the sector level and look for file signatures (also called magic bytes) that identify the start of different file types. For example, JPEG files start with the bytes FF D8 FF.
+    </p>
+    <p class="gs-text">
+      <strong>Recuva</strong> is a free file recovery tool that can recover deleted files from hard drives, USB drives, and memory cards. It shows which files are recoverable and which have been partially overwritten.
+    </p>
+    <p class="gs-text">
+      <strong>Autopsy</strong> is a digital forensics platform used by law enforcement. It can analyze disk images and recover deleted files along with their metadata like timestamps and original file paths.
+    </p>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Tools Required</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <ul class="gs-list">
+      <li>Recuva (free version)</li>
+      <li>Autopsy Digital Forensics Platform</li>
+      <li>A USB drive with deleted test files</li>
+      <li>Windows PC</li>
+    </ul>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Procedure</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <ol class="gs-steps">
+      <li>Copy some test files (images, documents, text files) to a USB drive</li>
+      <li>Delete the files and empty the Recycle Bin</li>
+      <li>Open Recuva and select the USB drive</li>
+      <li>Run a scan and note down the recoverable files</li>
+      <li>Recover the files to a different location</li>
+      <li>Now open Autopsy and create a new case</li>
+      <li>Add the USB drive as a data source</li>
+      <li>After the scan completes, go to Deleted Files section</li>
+      <li>Export the recovered files</li>
+      <li>Compare the results from both tools</li>
+    </ol>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Screenshots</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <div class="gs-image-row">
+      <div class="gs-image-block">
+        <img src="images/exp1/setup.png" alt="Test drive setup">
+        <div class="gs-image-caption">Setting up the test drive with files</div>
+      </div>
+      <div class="gs-image-block">
+        <img src="images/exp1/scan.png" alt="Recuva scanning">
+        <div class="gs-image-caption">Recuva scanning the USB drive</div>
+      </div>
+    </div>
+    <div class="gs-image-row">
+      <div class="gs-image-block">
+        <img src="images/exp1/scan2.png" alt="Recuva results">
+        <div class="gs-image-caption">List of recoverable files in Recuva</div>
+      </div>
+      <div class="gs-image-block">
+        <img src="images/exp1/recoverd.png" alt="Recovered files">
+        <div class="gs-image-caption">Files successfully recovered</div>
+      </div>
+    </div>
+    <div class="gs-image-row">
+      <div class="gs-image-block">
+        <img src="images/exp1/autospy.png" alt="Autopsy deleted files">
+        <div class="gs-image-caption">Autopsy showing deleted files view</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Result</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      The deleted files were successfully recovered using both Recuva and Autopsy. Recuva recovered 5 out of 6 deleted files completely. Autopsy also detected the same files and provided additional metadata like original timestamps and file paths.
+    </p>
+    <p class="gs-text">
+      This experiment demonstrates that simply deleting files is not enough to permanently remove data from a storage device. Forensic tools can easily recover deleted files unless the storage space has been overwritten.
+    </p>
+  </div>
+
+  <div class="gs-exp-nav">
+    <a href="../index.html">← Back to Home</a>
+    <a href="exp2.html">Next: Experiment 2 →</a>
+  </div>
+
+</div>
+
+<footer class="gs-footer">
+  <div class="gs-footer-bottom">
+    Chandu | Roll No: 2023006061 | GITAM University
+  </div>
+</footer>
+
+</body>
+</html>

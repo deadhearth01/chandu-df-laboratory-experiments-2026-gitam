@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 4 - FTK Imager Disk Imaging</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="gs-header">
+  <div class="gs-menu-btn">☰</div>
+  <div class="gs-site-name">Digital Forensics Lab</div>
+  <nav class="gs-header-nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+  </nav>
+</header>
+
+<div class="gs-breadcrumb">
+  <a href="../index.html">Home</a> / Experiment 4
+</div>
+
+<div class="gs-subpage-banner">
+  <div class="gs-exp-num">EXPERIMENT 4</div>
+  <h1>Creating the forensic image of the hard drive using FTK Imager forensics</h1>
+</div>
+
+<div class="gs-content">
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Aim</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      To create a bit-by-bit forensic image of a storage device using FTK Imager and verify its integrity using hash values.
+    </p>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Theory</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      Forensic disk imaging is the process of creating an exact bit-for-bit copy of a storage device. Unlike a simple file copy, a forensic image captures everything on the drive including deleted files, file slack, and unallocated space. This ensures no evidence is missed during investigation.
+    </p>
+    <p class="gs-text">
+      FTK Imager is a free forensic imaging tool developed by AccessData. It can create forensic images in various formats including E01 (EnCase format), DD (raw), and AFF. The tool also generates hash values (MD5 and SHA1) to verify that the image is an exact copy of the original.
+    </p>
+    <p class="gs-text">
+      Hash verification is crucial in forensics because it proves the evidence has not been tampered with. If the hash of the image matches the hash of the original drive, we can confirm the image is authentic.
+    </p>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Tools Required</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <ul class="gs-list">
+      <li>FTK Imager (free download from AccessData)</li>
+      <li>Source drive or USB device to image</li>
+      <li>Destination drive with sufficient storage space</li>
+      <li>Write blocker (recommended for actual forensic work)</li>
+    </ul>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Procedure</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <ol class="gs-steps">
+      <li>Download and install FTK Imager from the official website</li>
+      <li>Connect the source drive (USB or external HDD) to the computer</li>
+      <li>Launch FTK Imager as Administrator</li>
+      <li>Click File > Create Disk Image</li>
+      <li>Select the source type (Physical Drive, Logical Drive, or Image File)</li>
+      <li>Choose the source drive from the list</li>
+      <li>Select destination and image format (E01 recommended)</li>
+      <li>Enter case information: Case Number, Evidence Number, Examiner Name, Description</li>
+      <li>Choose compression level and fragment size if needed</li>
+      <li>Click Start to begin the imaging process</li>
+      <li>Wait for the process to complete - this may take time depending on drive size</li>
+      <li>Verify the hash values match between source and image</li>
+    </ol>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Screenshots</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <div class="gs-image-row">
+      <div class="gs-image-block">
+        <div class="gs-image-placeholder">Screenshot 1</div>
+        <div class="gs-image-caption">FTK Imager main interface</div>
+      </div>
+      <div class="gs-image-block">
+        <div class="gs-image-placeholder">Screenshot 2</div>
+        <div class="gs-image-caption">Selecting source drive for imaging</div>
+      </div>
+    </div>
+    <div class="gs-image-row">
+      <div class="gs-image-block">
+        <div class="gs-image-placeholder">Screenshot 3</div>
+        <div class="gs-image-caption">Imaging in progress with hash calculation</div>
+      </div>
+      <div class="gs-image-block">
+        <div class="gs-image-placeholder">Screenshot 4</div>
+        <div class="gs-image-caption">Verification complete with matching hash values</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Result</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      A forensic image of the storage device was successfully created using FTK Imager. The MD5 and SHA1 hash values of the created image matched the hash values of the original source drive, confirming that the image is an exact bit-by-bit copy. This forensic image can now be used for investigation without risking damage to the original evidence.
+    </p>
+  </div>
+
+  <div class="gs-exp-nav">
+    <a href="exp3.html">← Experiment 3</a>
+    <a href="exp5.html">Experiment 5 →</a>
+  </div>
+
+</div>
+
+<footer class="gs-footer">
+  <div class="gs-footer-bottom">
+    Chandu | Roll No: 2023006061 | GITAM University
+  </div>
+</footer>
+
+</body>
+</html>

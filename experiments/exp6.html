@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 6 - Browser Artifacts Extraction</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="gs-header">
+  <div class="gs-menu-btn">☰</div>
+  <div class="gs-site-name">Digital Forensics Lab</div>
+  <nav class="gs-header-nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+  </nav>
+</header>
+
+<div class="gs-breadcrumb">
+  <a href="../index.html">Home</a> / Experiment 6
+</div>
+
+<div class="gs-subpage-banner">
+  <div class="gs-exp-num">EXPERIMENT 6</div>
+  <h1>Extraction of the browser artefacts</h1>
+</div>
+
+<div class="gs-content">
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Aim</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      To extract and analyze browser artifacts including browsing history, cookies, cache, and downloaded files for forensic investigation.
+    </p>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Theory</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      Web browsers store a significant amount of user activity data locally on the computer. This data, known as browser artifacts, includes browsing history, search queries, cookies, cached files, bookmarks, saved passwords, and download history.
+    </p>
+    <p class="gs-text">
+      Different browsers store their data in different locations and formats. Google Chrome stores data in SQLite databases located in the user's AppData folder. Mozilla Firefox also uses SQLite databases but in a different location. Microsoft Edge stores data similarly to Chrome since it is also Chromium-based.
+    </p>
+    <p class="gs-text">
+      For forensic investigators, browser artifacts can reveal what websites a user visited, when they visited them, what they searched for, what files they downloaded, and their login activities. This information can be crucial evidence in many types of investigations.
+    </p>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Tools Required</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <ul class="gs-list">
+      <li>DB Browser for SQLite (free database viewer)</li>
+      <li>NirSoft BrowsingHistoryView</li>
+      <li>Chrome/Firefox/Edge browser data files</li>
+      <li>Windows File Explorer</li>
+    </ul>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Procedure</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    
+    <p class="gs-text"><strong>Locating Browser Data:</strong></p>
+    <ul class="gs-list">
+      <li>Chrome: C:\Users\[Username]\AppData\Local\Google\Chrome\User Data\Default\</li>
+      <li>Firefox: C:\Users\[Username]\AppData\Roaming\Mozilla\Firefox\Profiles\</li>
+      <li>Edge: C:\Users\[Username]\AppData\Local\Microsoft\Edge\User Data\Default\</li>
+    </ul>
+
+    <p class="gs-text"><strong>Steps:</strong></p>
+    <ol class="gs-steps">
+      <li>Navigate to the browser data folder using File Explorer (enable Show Hidden Items)</li>
+      <li>Copy the relevant database files (History, Cookies, Login Data) to a working folder</li>
+      <li>Open DB Browser for SQLite</li>
+      <li>Load the History file and browse the 'urls' table to see visited websites</li>
+      <li>Check the 'downloads' table to see downloaded files</li>
+      <li>Load the Cookies file to examine stored cookies</li>
+      <li>Use BrowsingHistoryView for a more user-friendly view of all history</li>
+      <li>Export the data to CSV or HTML format for documentation</li>
+      <li>Analyze the timestamps to create a timeline of user activity</li>
+    </ol>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Screenshots</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <div class="gs-image-row">
+      <div class="gs-image-block">
+        <img src="images/exp6/autospy.png" alt="Browser artifacts in Autopsy">
+        <div class="gs-image-caption">Autopsy showing extracted browser artifacts</div>
+      </div>
+      <div class="gs-image-block">
+        <img src="images/exp6/autospy1.png" alt="Browser history details">
+        <div class="gs-image-caption">Detailed view of browser history and cookies</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Result</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      Browser artifacts were successfully extracted from the system. The browsing history, download records, and cookies were retrieved by accessing the browser's SQLite database files. This information provides a detailed record of the user's web activity and can serve as important evidence in forensic investigations.
+    </p>
+  </div>
+
+  <div class="gs-exp-nav">
+    <a href="exp5.html">← Experiment 5</a>
+    <a href="exp7.html">Experiment 7 →</a>
+  </div>
+
+</div>
+
+<footer class="gs-footer">
+  <div class="gs-footer-bottom">
+    Chandu | Roll No: 2023006061 | GITAM University
+  </div>
+</footer>
+
+</body>
+</html>

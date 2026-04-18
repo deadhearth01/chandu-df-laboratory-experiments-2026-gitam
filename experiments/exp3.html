@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 3 - EXIF Data Extraction</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="gs-header">
+  <div class="gs-menu-btn">☰</div>
+  <div class="gs-site-name">Digital Forensics Lab</div>
+  <nav class="gs-header-nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+  </nav>
+</header>
+
+<div class="gs-breadcrumb">
+  <a href="../index.html">Home</a> / Experiment 3
+</div>
+
+<div class="gs-subpage-banner">
+  <div class="gs-exp-num">EXPERIMENT 3</div>
+  <h1>Extraction of the exchangeable image file format (EXIF) data from Image Files using Exifreader Software</h1>
+</div>
+
+<div class="gs-content">
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Aim</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      To extract and analyze EXIF metadata from digital image files using Exifreader software for forensic investigation purposes.
+    </p>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Theory</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      EXIF stands for Exchangeable Image File Format. It is a standard that specifies the formats for images and ancillary tags used by digital cameras and scanners. When a photo is taken with a digital camera or smartphone, the device automatically embeds metadata into the image file.
+    </p>
+    <p class="gs-text">
+      This metadata includes valuable information such as camera make and model, date and time the photo was taken, GPS coordinates (if location services were enabled), exposure settings, resolution, and sometimes even the software used to edit the image.
+    </p>
+    <p class="gs-text">
+      In digital forensics, EXIF data is extremely important because it can help investigators establish when and where a photo was taken, what device was used, and whether the image has been modified. This evidence can be crucial in criminal investigations.
+    </p>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Tools Required</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <ul class="gs-list">
+      <li>Exifreader Software (or similar EXIF viewer)</li>
+      <li>Sample image files with EXIF data (photos from smartphone/camera)</li>
+      <li>Windows operating system</li>
+    </ul>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Procedure</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <ol class="gs-steps">
+      <li>Download and install Exifreader software on the system</li>
+      <li>Collect sample image files from different sources (camera, smartphone, internet)</li>
+      <li>Open Exifreader application</li>
+      <li>Load an image file by clicking File > Open or dragging the image into the application</li>
+      <li>The software will automatically display all EXIF metadata embedded in the image</li>
+      <li>Note down important information like camera model, date/time, GPS coordinates</li>
+      <li>Export the metadata report if required</li>
+      <li>Compare EXIF data from multiple images to identify patterns</li>
+      <li>Try loading an edited image to see if modification traces are present</li>
+    </ol>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Screenshots</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <div class="gs-image-row">
+      <div class="gs-image-block">
+        <img src="images/exp3/exif.png" alt="EXIF data extraction">
+        <div class="gs-image-caption">Exifreader showing extracted EXIF metadata from image</div>
+      </div>
+      <div class="gs-image-block">
+        <img src="images/exp3/exif2.png" alt="EXIF metadata details">
+        <div class="gs-image-caption">Detailed EXIF data including camera model and timestamps</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Result</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      The EXIF metadata was successfully extracted from the sample images using Exifreader software. The extracted data included camera make and model, date and time stamps, resolution details, and GPS coordinates. This demonstrates how digital images contain hidden metadata that can be valuable for forensic investigations.
+    </p>
+  </div>
+
+  <div class="gs-exp-nav">
+    <a href="exp2.html">← Experiment 2</a>
+    <a href="exp4.html">Experiment 4 →</a>
+  </div>
+
+</div>
+
+<footer class="gs-footer">
+  <div class="gs-footer-bottom">
+    Chandu | Roll No: 2023006061 | GITAM University
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 2 - Steganography</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="gs-header">
+  <div class="gs-menu-btn">☰</div>
+  <div class="gs-site-name">Digital Forensics Lab</div>
+  <nav class="gs-header-nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+  </nav>
+</header>
+
+<div class="gs-breadcrumb">
+  <a href="../index.html">Home</a> / Experiment 2
+</div>
+
+<div class="gs-subpage-banner">
+  <div class="gs-exp-num">EXPERIMENT 2</div>
+  <h1>Study the steps for hiding and extracting any text file behind an image file/Audio file using Command Prompt</h1>
+</div>
+
+<div class="gs-content">
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Aim</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      To hide a text file inside an image using Windows Command Prompt and then extract it back.
+    </p>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Theory</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      Steganography is the practice of hiding secret information inside a normal looking file. The word comes from Greek words meaning "covered writing". Unlike encryption which makes data unreadable, steganography hides the fact that secret data exists at all.
+    </p>
+    <p class="gs-text">
+      In Windows, we can use the COPY /B command to combine two files at the binary level. When we combine a JPEG image with a ZIP file, the resulting file still opens as a normal image. But if we change the extension to .zip, we can extract the hidden content.
+    </p>
+    <p class="gs-text">
+      This works because image viewers read only until the end of image marker and ignore any extra data appended after it.
+    </p>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Tools Required</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <ul class="gs-list">
+      <li>Windows Command Prompt</li>
+      <li>WinRAR or 7-Zip</li>
+      <li>A JPEG image file</li>
+      <li>A text file with secret message</li>
+    </ul>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Procedure</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    
+    <p class="gs-text"><strong>Part A - Hiding the file:</strong></p>
+    <ol class="gs-steps">
+      <li>Create a text file called secret.txt with your message</li>
+      <li>Compress secret.txt into secret.zip using WinRAR</li>
+      <li>Keep both image.jpg and secret.zip in the same folder</li>
+      <li>Open Command Prompt and navigate to that folder</li>
+      <li>Run: <code>copy /b image.jpg + secret.zip output.jpg</code></li>
+      <li>The output.jpg file now contains hidden data</li>
+    </ol>
+
+    <p class="gs-text"><strong>Part B - Extracting the file:</strong></p>
+    <ol class="gs-steps">
+      <li>Rename output.jpg to output.zip</li>
+      <li>Open output.zip with WinRAR or 7-Zip</li>
+      <li>Extract secret.txt from the archive</li>
+      <li>Open the text file to see your hidden message</li>
+    </ol>
+  </div>
+
+  <div class="gs-section">
+    <div class="gs-heading">
+      <h2>Screenshots</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <div class="gs-image-row">
+      <div class="gs-image-block">
+        <img src="images/exp2/image.png" alt="Steganography CMD">
+        <div class="gs-image-caption">Hiding text file inside image using COPY /B command in CMD</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gs-section-alt">
+    <div class="gs-heading">
+      <h2>Result</h2>
+      <div class="gs-heading-line"></div>
+    </div>
+    <p class="gs-text">
+      The text file was successfully hidden inside the image file using the COPY /B command. The output image opened normally in any image viewer. By renaming the extension to .zip, the hidden text file was extracted successfully. This demonstrates a simple steganography technique that can be used to hide information.
+    </p>
+  </div>
+
+  <div class="gs-exp-nav">
+    <a href="exp1.html">← Experiment 1</a>
+    <a href="exp3.html">Experiment 3 →</a>
+  </div>
+
+</div>
+
+<footer class="gs-footer">
+  <div class="gs-footer-bottom">
+    Chandu | Roll No: 2023006061 | GITAM University
+  </div>
+</footer>
+
+</body>
+</html>
